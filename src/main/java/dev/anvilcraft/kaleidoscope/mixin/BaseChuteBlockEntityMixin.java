@@ -145,6 +145,7 @@ public abstract class BaseChuteBlockEntityMixin extends BlockEntity {
 
     @WrapOperation(
         method = "tick",
+        require = 0,
         at = @At(
             value = "INVOKE",
             target = "Ldev/dubhe/anvilcraft/block/entity/BaseChuteBlockEntity;"
