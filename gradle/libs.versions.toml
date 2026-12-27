@@ -2,12 +2,12 @@
 minecraft = "1.21.1"
 neoForge = "21.1.238"
 registrate = "MC1.21-1.3.0+62"
-anvillib = "2.0.0+snapshot.+"
-anvilcraft = "1.6.0+snapshot.+"
+anvillib = "2.0.1+snapshot.+"
+anvilcraft = "1.6.1+build.+"
 modDevGradle = "2.0.140"
 lombok = "8.7.1"
-kaleidoscopeCookery = "1.1.2-neoforge+mc1.21.1"
-kaleidoscopeDoll = "1.3.0-neoforge+mc1.21.1"
+kaleidoscopeCookery = "1.8.0-neoforge+mc1.21.1"
+kaleidoscopeDoll = "1.4.2-neoforge+mc1.21.1"
 
 [libraries]
 registrate = { group = "com.tterrag.registrate", name = "Registrate", version.ref = "registrate" }

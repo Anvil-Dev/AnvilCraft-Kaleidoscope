@@ -5,7 +5,6 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "BaseChuteBlockEntityMixin",
-    "BlockEntityBuilderMixin",
     "CustomDollBlockEntityMixin",
     "CustomDollItemMixin",
     "DollBlockMixin"
