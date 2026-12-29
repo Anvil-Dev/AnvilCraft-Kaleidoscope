@@ -18,7 +18,7 @@ public class AnvilCraftKaleidoscope {
     public static final Registrum REGISTRATE = Registrum.create(MOD_ID);
 
     public AnvilCraftKaleidoscope(IEventBus modEventBus, ModContainer modContainer) {
-        AddonBlockEntities.init();
+        AddonBlockEntities.init(modEventBus);
         AddonDatagen.init();
         AddonItemGroups.register(modEventBus);
     }

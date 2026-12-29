@@ -142,4 +142,25 @@ public abstract class BaseChuteBlockEntityMixin extends BlockEntity {
         }
         return original.call(instance, aClass, aabb, predicate);
     }
+
+    @WrapOperation(
+        method = "tick",
+        require = 0,
+        at = @At(
+            value = "INVOKE",
+            target = "Ldev/dubhe/anvilcraft/block/entity/BaseChuteBlockEntity;"
+                     + "canSuctionItemEntities(Lnet/minecraft/core/BlockPos;Z)Z"
+        )
+    )
+    boolean suction(BaseChuteBlockEntity instance, BlockPos inputPos, boolean hasHandler, Operation<Boolean> original) {
+        if (hasHandler && instance.getLevel() != null) {
+            BlockEntity entity = instance.getLevel().getBlockEntity(inputPos);
+            if (entity instanceof PotBlockEntity
+                || entity instanceof StockpotBlockEntity
+                || entity instanceof MillstoneBlockEntity) {
+                return true;
+            }
+        }
+        return original.call(instance, inputPos, hasHandler);
+    }
 }
