@@ -73,7 +73,7 @@ jobs:
         with:
           mod: build/libs/${{ steps.properties.outputs.mod_id }}-neoforge-${{ steps.version.outputs.version }}.jar
           extra-mods: |
-            anvilcraft:1.21.1-1.6.1+build.3288
+            anvilcraft:1.21.1-1.6.1+build.3416
             kaleidoscope-cookery:1.8.0-neoforge+mc1.21.1
             kaleidoscope-doll:1.4.2-neoforge+mc1.21.1
 
@@ -98,7 +98,7 @@ jobs:
           curseforge-token: ${{ secrets.CURSEFORGE_TOKEN }}
 
           dependencies: |
-            anvilcraft:1.21.1-1.6.1+build.3288(required){modrinth:vuISAWPc}{curseforge:986251}
+            anvilcraft:1.21.1-1.6.1+build.3416(required){modrinth:vuISAWPc}{curseforge:986251}
             kaleidoscope-cookery@1.8.0-neoforge+mc1.21.1(required){modrinth:v17FatAc}{curseforge:1309203}
             kaleidoscope-doll@1.4.2-neoforge+mc1.21.1(required){modrinth:vQLjjxNs}{curseforge:1233277}
 

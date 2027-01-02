@@ -28,9 +28,10 @@ import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 
-import java.util.HashMap;
+import java.util.Collections;
 import java.util.List;
 import java.util.Map;
+import java.util.WeakHashMap;
 import java.util.function.Predicate;
 
 @Mixin(BaseChuteBlockEntity.class)
@@ -47,7 +48,8 @@ public abstract class BaseChuteBlockEntityMixin extends BlockEntity {
     protected abstract Direction getOutputDirection();
 
     @Unique
-    private static final Map<Level, DummyCat> anvilcraftKaleidoscope$dummyCats = new HashMap<>();
+    private static final Map<Level, DummyCat> anvilcraftKaleidoscope$dummyCats =
+        Collections.synchronizedMap(new WeakHashMap<>());
 
     @Shadow
     @Final
