@@ -1,7 +1,8 @@
 dependencies {
     // Anvil Lib
     implementation(libs.anvillib)
-    // interfaceInjectionData(libs.anvillib)
+    interfaceInjectionData(libs.anvillibRecipe)
+    interfaceInjectionData(libs.anvillibMoveableEntityBlock)
 
     // AnvilCraft
     implementation(libs.anvilcraft) { transitive = false }
